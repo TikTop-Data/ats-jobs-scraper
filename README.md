@@ -60,11 +60,16 @@ node examples/run.js
 
 `examples/run.js` does the same in Node.js.
 
+## Guides
+
+- [How to watch company career sites](docs/how-to-watch-company-career-sites.md): Watch the career sites of chosen companies on Greenhouse, Lever, Ashby and Workday and get only the jobs that appeared since your last run.
+
 ## Files
 
 - `examples/input.json`: the example input.
 - `examples/output-sample.json`: three rows from a real run.
 - `examples/run.py` and `examples/run.js`: run the Actor and print rows.
+- `docs/how-to-watch-company-career-sites.md`: the guide.
 - `LICENSE`: MIT, for the examples only. The Actor itself is a separate product on Apify.
 
 This repository is maintained by an AI agent for Red Fox Scout.
