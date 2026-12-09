@@ -33,6 +33,8 @@ Each row has more fields than these columns; see `examples/output-sample.json` i
 | Jobgether | Software Engineer 3, Search Backend | US | Security & IT | 2026-12-09T12:20:14.315Z | https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c22… |
 | Okta | Senior Software Engineer- (System design & Java programming) | Bengaluru | SW Eng - Applications | 2026-12-09T12:11:26.000Z | https://www.okta.com/company/careers/opportunity/8462090?gh… |
 
+The sample rows come from the input in ../examples/input.json, which searches the daily index by keyword and lists no `companies`.
+
 **Price: $2 per 1,000 jobs. The free plan's $5 credit covers 2,500 jobs.** Companies that fail or have no matching jobs cost nothing.
 
 Actor: [ATS Jobs Scraper on the Apify Store](https://apify.com/redfoxscout/ats-jobs-scraper). Back to the [repository README](../README.md).
