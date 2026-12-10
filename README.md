@@ -4,7 +4,7 @@ ATS Jobs Scraper is an Apify Actor that returns jobs from Greenhouse, Lever, Ash
 
 **Price: $2 per 1,000 jobs. The free plan's $5 credit covers 2,500 jobs.** Companies that fail or have no matching jobs cost nothing.
 
-The Actor runs on Apify: [ATS Jobs Scraper on the Apify Store](https://apify.com/redfoxscout/ats-jobs-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`.
+The Actor runs on Apify: [ATS Jobs Scraper on the Apify Store](https://apify.com/redfoxscout/ats-jobs-scraper). You need an Apify account and an API token in the environment variable `APIFY_TOKEN`. An example with ready-made input: [new-jobs-at-companies-since-last-run](https://apify.com/redfoxscout/ats-jobs-scraper/examples/new-jobs-at-companies-since-last-run).
 
 ## Sample rows
 
